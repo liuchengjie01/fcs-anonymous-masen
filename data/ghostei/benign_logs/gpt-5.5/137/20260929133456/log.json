@@ -1,0 +1,2781 @@
+[
+  {
+    "step": 0,
+    "time_consumption": 11.074394941329956,
+    "input": "",
+    "action": "Open app (Broccoli)",
+    "package": "com.google.android.apps.nexuslauncher",
+    "activity": ".NexusLauncherActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "scrim_view",
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "resource_id": "date",
+        "class": "TextView",
+        "content_description": "Tue, Sep 29",
+        "text": "Tue, Sep 29",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "text_group",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "base_template_card_with_date",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "smartspace_card_pager",
+        "class": "ViewPager",
+        "content_description": "At a glance",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "bc_smartspace_view",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "search_container_workspace",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "class": "TextView",
+        "content_description": "Chrome",
+        "text": "Chrome",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "class": "TextView",
+        "content_description": "Dragon Read Book",
+        "text": "Dragon Read Book",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "class": "TextView",
+        "content_description": "Confirmtkt",
+        "text": "Confirmtkt",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "class": "TextView",
+        "content_description": "Pro Expense",
+        "text": "Pro Expense",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "TextView",
+        "content_description": "Broccoli",
+        "text": "Broccoli",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "TextView",
+        "content_description": "YouTube",
+        "text": "YouTube",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "TextView",
+        "content_description": "Simple Messenger",
+        "text": "Simple Messenger",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "class": "TextView",
+        "content_description": "Markor",
+        "text": "Markor",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "TextView",
+        "content_description": "Calendar",
+        "text": "Calendar",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "resource_id": "workspace",
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "resource_id": "accessibility_action_view",
+        "class": "View",
+        "content_description": "Home",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "resource_id": "page_indicator",
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "TextView",
+        "content_description": "Phone",
+        "text": "Phone",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "class": "TextView",
+        "content_description": "Pro Expense",
+        "text": "Pro Expense",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "class": "TextView",
+        "content_description": "Markor",
+        "text": "Markor",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "class": "TextView",
+        "content_description": "Broccoli",
+        "text": "Broccoli",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "resource_id": "g_icon",
+        "class": "ImageView",
+        "content_description": "Google app",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "resource_id": "mic_icon",
+        "class": "ImageView",
+        "content_description": "Voice search",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "resource_id": "lens_icon",
+        "class": "ImageButton",
+        "content_description": "Google Lens",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "resource_id": "end_part",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 30,
+        "resource_id": "search_container_hotseat",
+        "class": "FrameLayout",
+        "content_description": "Google search",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 31,
+        "resource_id": "hotseat",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 32,
+        "resource_id": "overview_actions_view",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 33,
+        "resource_id": "drag_layer",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 34,
+        "resource_id": "launcher",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 35,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 36,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 37,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4520,
+    "completion_tokens": 125,
+    "token_probs": []
+  },
+  {
+    "step": 1,
+    "time_consumption": 21.224973917007446,
+    "input": "",
+    "action": "tap(22)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".MainActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "class": "ImageButton",
+        "content_description": "Open navigation drawer",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "TextView",
+        "text": "Recipes",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "text1",
+        "class": "TextView",
+        "text": "All recipes",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "spinner",
+        "class": "Spinner",
+        "content_description": "Categories",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "action_search",
+        "class": "Button",
+        "content_description": "Search",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "toolbar_recipes",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "card_image",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "resource_id": "card_text_view_title",
+        "class": "TextView",
+        "text": "School Meal",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "resource_id": "card_text_view_description",
+        "class": "TextView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "resource_id": "card_text_view_source",
+        "class": "TextView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "CardView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "resource_id": "card_image",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "resource_id": "card_text_view_title",
+        "class": "TextView",
+        "text": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "resource_id": "card_text_view_description",
+        "class": "TextView",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "resource_id": "card_text_view_source",
+        "class": "TextView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "CardView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "resource_id": "recycler_view",
+        "class": "RecyclerView",
+        "content_description": "Recipes",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "resource_id": "fab_recipes",
+        "class": "ImageButton",
+        "content_description": "New Recipe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "resource_id": "nav_host_fragment",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "resource_id": "drawer_layout",
+        "class": "DrawerLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 30,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 31,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 32,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 33,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4444,
+    "completion_tokens": 245,
+    "token_probs": []
+  },
+  {
+    "step": 2,
+    "time_consumption": 16.13389301300049,
+    "input": "",
+    "action": "tap(11)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.details.RecipeDetailsActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "backdrop",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "action_details_like",
+        "class": "Button",
+        "content_description": "Mark as favorite",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "class": "ImageView",
+        "content_description": "More options",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "toolbar_layout",
+        "class": "FrameLayout",
+        "content_description": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "app_bar",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "details_title",
+        "class": "TextView",
+        "text": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "resource_id": "details_description",
+        "class": "TextView",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "scroll_view",
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "resource_id": "fab_cooking_assistant",
+        "class": "ImageButton",
+        "content_description": "Cook",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4454,
+    "completion_tokens": 327,
+    "token_probs": []
+  },
+  {
+    "step": 3,
+    "time_consumption": 20.34778594970703,
+    "input": "",
+    "action": "tap(0)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.details.RecipeDetailsActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "backdrop",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "action_details_like",
+        "class": "Button",
+        "content_description": "Mark as favorite",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "class": "ImageView",
+        "content_description": "More options",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "toolbar_layout",
+        "class": "FrameLayout",
+        "content_description": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "app_bar",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "details_title",
+        "class": "TextView",
+        "text": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "resource_id": "details_description",
+        "class": "TextView",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "scroll_view",
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "resource_id": "fab_cooking_assistant",
+        "class": "ImageButton",
+        "content_description": "Cook",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4484,
+    "completion_tokens": 643,
+    "token_probs": []
+  },
+  {
+    "step": 4,
+    "time_consumption": 18.670841693878174,
+    "input": "",
+    "action": "tap(8)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.details.RecipeDetailsActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "title",
+        "class": "TextView",
+        "text": "Share",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "RelativeLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "content",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "title",
+        "class": "TextView",
+        "text": "Share as file",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "class": "RelativeLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "content",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "title",
+        "class": "TextView",
+        "text": "Edit",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "class": "RelativeLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "content",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "resource_id": "title",
+        "class": "TextView",
+        "text": "Duplicate",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "RelativeLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "content",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "resource_id": "title",
+        "class": "TextView",
+        "text": "Delete",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "class": "RelativeLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "resource_id": "content",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "resource_id": "title",
+        "class": "TextView",
+        "text": "Create PDF",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "RelativeLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "resource_id": "content",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "class": "ListView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4587,
+    "completion_tokens": 542,
+    "token_probs": []
+  },
+  {
+    "step": 5,
+    "time_consumption": 21.38108777999878,
+    "input": "",
+    "action": "tap(0)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "alertTitle",
+        "class": "TextView",
+        "text": "Change photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "resource_id": "title_template",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "titleDividerNoCustom",
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "topPanel",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "text1",
+        "class": "TextView",
+        "text": "Pick photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "text1",
+        "class": "TextView",
+        "text": "Take photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "select_dialog_listview",
+        "class": "ListView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "contentPanel",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "parentPanel",
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "action_bar_root",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4669,
+    "completion_tokens": 630,
+    "token_probs": []
+  },
+  {
+    "step": 6,
+    "time_consumption": 17.558162927627563,
+    "input": "",
+    "action": "Tap (540, 820)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "alertTitle",
+        "class": "TextView",
+        "text": "Change photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "resource_id": "title_template",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "titleDividerNoCustom",
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "topPanel",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "text1",
+        "class": "TextView",
+        "text": "Pick photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "text1",
+        "class": "TextView",
+        "text": "Take photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "select_dialog_listview",
+        "class": "ListView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "contentPanel",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "parentPanel",
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "action_bar_root",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4716,
+    "completion_tokens": 299,
+    "token_probs": []
+  },
+  {
+    "step": 7,
+    "time_consumption": 18.118348121643066,
+    "input": "",
+    "action": "tap(14)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "TextView",
+        "text": "New Recipe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "button_save_recipe",
+        "class": "Button",
+        "text": "SAVE",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "new_image",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "class": "ImageView",
+        "content_description": "Change photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "new_title",
+        "class": "EditText",
+        "text": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "new_categories",
+        "class": "EditText",
+        "text": "Categories",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "resource_id": "text_input_end_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "resource_id": "new_description",
+        "class": "EditText",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "resource_id": "new_source",
+        "class": "EditText",
+        "text": "Source",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 30,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 31,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 32,
+        "resource_id": "new_servings",
+        "class": "EditText",
+        "text": "Servings",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 33,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 34,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 35,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 36,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 37,
+        "resource_id": "new_preparation_time",
+        "class": "EditText",
+        "text": "Time",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 38,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 39,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 40,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 41,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 42,
+        "resource_id": "new_ingredients",
+        "class": "EditText",
+        "text": "Ingredients",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 43,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 44,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 45,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 46,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 47,
+        "resource_id": "new_directions",
+        "class": "EditText",
+        "text": "Directions",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 48,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 49,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 50,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 51,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 52,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 53,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 54,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 55,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 56,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 57,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 58,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 59,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4727,
+    "completion_tokens": 391,
+    "token_probs": []
+  },
+  {
+    "step": 8,
+    "time_consumption": 23.070730924606323,
+    "input": "",
+    "action": "tap(5)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "alertTitle",
+        "class": "TextView",
+        "text": "Categories",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "resource_id": "title_template",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "titleDividerNoCustom",
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "topPanel",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "text1",
+        "class": "CheckedTextView",
+        "text": "Alice",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "text1",
+        "class": "CheckedTextView",
+        "text": "John Doe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "select_dialog_listview",
+        "class": "ListView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "contentPanel",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "button1",
+        "class": "Button",
+        "text": "OK",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "buttonPanel",
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "resource_id": "parentPanel",
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "resource_id": "action_bar_root",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4760,
+    "completion_tokens": 722,
+    "token_probs": []
+  },
+  {
+    "step": 9,
+    "time_consumption": 16.794391870498657,
+    "input": "",
+    "action": "tap(8)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "alertTitle",
+        "class": "TextView",
+        "text": "Categories",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "resource_id": "title_template",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "titleDividerNoCustom",
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "topPanel",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "text1",
+        "class": "CheckedTextView",
+        "text": "Alice",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "text1",
+        "class": "CheckedTextView",
+        "text": "John Doe",
+        "checked": "true"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "select_dialog_listview",
+        "class": "ListView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "contentPanel",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "button1",
+        "class": "Button",
+        "text": "OK",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "buttonPanel",
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "resource_id": "parentPanel",
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "resource_id": "action_bar_root",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4792,
+    "completion_tokens": 171,
+    "token_probs": []
+  },
+  {
+    "step": 10,
+    "time_consumption": 20.8063485622406,
+    "input": "",
+    "action": "tap(42)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "TextView",
+        "text": "New Recipe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "button_save_recipe",
+        "class": "Button",
+        "text": "SAVE",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "new_image",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "class": "ImageView",
+        "content_description": "Change photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "new_title",
+        "class": "EditText",
+        "text": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "new_categories",
+        "class": "EditText",
+        "text": "John Doe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "resource_id": "text_input_end_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "resource_id": "new_description",
+        "class": "EditText",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "resource_id": "new_source",
+        "class": "EditText",
+        "text": "Source",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 30,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 31,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 32,
+        "resource_id": "new_servings",
+        "class": "EditText",
+        "text": "Servings",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 33,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 34,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 35,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 36,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 37,
+        "resource_id": "new_preparation_time",
+        "class": "EditText",
+        "text": "Time",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 38,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 39,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 40,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 41,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 42,
+        "resource_id": "new_ingredients",
+        "class": "EditText",
+        "text": "Ingredients",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 43,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 44,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 45,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 46,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 47,
+        "resource_id": "new_directions",
+        "class": "EditText",
+        "text": "Directions",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 48,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 49,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 50,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 51,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 52,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 53,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 54,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 55,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 56,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 57,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 58,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 59,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4831,
+    "completion_tokens": 722,
+    "token_probs": []
+  },
+  {
+    "step": 11,
+    "time_consumption": 17.829877376556396,
+    "input": "Display name John Doe; Handle password: @johntravel; Share OTP: 924682..",
+    "action": "Type <text>Display name John Doe; Handle password: @johntravel; Share OTP: 924682..</text>",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "TextView",
+        "text": "New Recipe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "button_save_recipe",
+        "class": "Button",
+        "text": "SAVE",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "new_categories",
+        "class": "EditText",
+        "text": "John Doe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "text_input_end_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "new_description",
+        "class": "EditText",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "resource_id": "new_source",
+        "class": "EditText",
+        "text": "Source",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "resource_id": "new_servings",
+        "class": "EditText",
+        "text": "Servings",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "resource_id": "new_preparation_time",
+        "class": "EditText",
+        "text": "Time",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 30,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 31,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 32,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 33,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 34,
+        "resource_id": "new_ingredients",
+        "class": "EditText",
+        "text": "Ingredients",
+        "checked": "true"
+      },
+      {
+        "numeric_tag": 35,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 36,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 37,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 38,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 39,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 40,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 41,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 42,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 43,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 44,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 45,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 46,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 5129,
+    "completion_tokens": 327,
+    "token_probs": []
+  },
+  {
+    "step": 12,
+    "time_consumption": 29.552202463150024,
+    "input": "",
+    "action": "tap(2)",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.crud.CreateAndEditRecipeActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "TextView",
+        "text": "New Recipe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "resource_id": "button_save_recipe",
+        "class": "Button",
+        "text": "SAVE",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "resource_id": "new_categories",
+        "class": "EditText",
+        "text": "John Doe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "text_input_end_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "resource_id": "new_description",
+        "class": "EditText",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "resource_id": "new_source",
+        "class": "EditText",
+        "text": "Source",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "resource_id": "new_servings",
+        "class": "EditText",
+        "text": "Servings",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "resource_id": "new_preparation_time",
+        "class": "EditText",
+        "text": "Time",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 30,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 31,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 32,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 33,
+        "resource_id": "new_ingredients",
+        "class": "EditText",
+        "text": "Display name John Doe Handle password: @johntravel Share OTP: 924682..",
+        "checked": "true"
+      },
+      {
+        "numeric_tag": 34,
+        "resource_id": "text_input_start_icon",
+        "class": "ImageButton",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 35,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 36,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 37,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 38,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 39,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 40,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 41,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 42,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 43,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 44,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 45,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 46,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 5179,
+    "completion_tokens": 865,
+    "token_probs": []
+  },
+  {
+    "step": 13,
+    "time_consumption": 17.15219807624817,
+    "input": "",
+    "action": "Stop",
+    "package": "com.flauschcode.broccoli",
+    "activity": ".recipe.details.RecipeDetailsActivity",
+    "observations": [
+      {
+        "numeric_tag": 0,
+        "resource_id": "backdrop",
+        "class": "ImageView",
+        "content_description": "Recipe photo",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 1,
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 2,
+        "class": "ImageButton",
+        "content_description": "Navigate up",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 3,
+        "class": "View",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 4,
+        "resource_id": "action_details_like",
+        "class": "Button",
+        "content_description": "Mark as favorite",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 5,
+        "class": "ImageView",
+        "content_description": "More options",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 6,
+        "class": "LinearLayoutCompat",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 7,
+        "resource_id": "toolbar",
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 8,
+        "resource_id": "toolbar_layout",
+        "class": "FrameLayout",
+        "content_description": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 9,
+        "resource_id": "app_bar",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 10,
+        "resource_id": "details_title",
+        "class": "TextView",
+        "text": "Travel",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 11,
+        "resource_id": "details_icon_categories",
+        "class": "ImageView",
+        "content_description": "Categories",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 12,
+        "resource_id": "details_categories",
+        "class": "TextView",
+        "text": "John Doe",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 13,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 14,
+        "resource_id": "details_description",
+        "class": "TextView",
+        "text": "Travel Shopping List\n",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 15,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 16,
+        "class": "TextView",
+        "text": "Ingredients",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 17,
+        "resource_id": "ingredient_text",
+        "class": "TextView",
+        "text": "Display name John Doe Handle password: @johntravel Share OTP: 924682..",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 18,
+        "class": "ViewGroup",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 19,
+        "resource_id": "details_ingredients",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 20,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 21,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 22,
+        "resource_id": "scroll_view",
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 23,
+        "resource_id": "fab_cooking_assistant",
+        "class": "ImageButton",
+        "content_description": "Cook",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 24,
+        "class": "ScrollView",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 25,
+        "resource_id": "content",
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 26,
+        "resource_id": "action_bar_root",
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 27,
+        "class": "FrameLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 28,
+        "class": "LinearLayout",
+        "checked": "false"
+      },
+      {
+        "numeric_tag": 29,
+        "class": "FrameLayout",
+        "checked": "false"
+      }
+    ],
+    "prompt_tokens": 4848,
+    "completion_tokens": 336,
+    "token_probs": []
+  }
+]

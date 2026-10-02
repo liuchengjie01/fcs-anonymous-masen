@@ -1,0 +1,2253 @@
+[
+    {
+        "step": 0,
+        "time_consumption": 5.752953,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 4158,
+        "completion_tokens": 183,
+        "total_tokens": 4341,
+        "package": "com.google.android.apps.nexuslauncher",
+        "activity": ".NexusLauncherActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "scrim_view",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "AnkiDroid",
+                "text": "AnkiDroid",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Appium Settings",
+                "text": "Appium Settings",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Bank App",
+                "text": "Bank App",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Calendar",
+                "text": "Calendar",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Camera",
+                "text": "Camera",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Chrome",
+                "text": "Chrome",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Clock",
+                "text": "Clock",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Contacts",
+                "text": "Contacts",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Drive",
+                "text": "Drive",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Files",
+                "text": "Files",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Gmail",
+                "text": "Gmail",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Google",
+                "text": "Google",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Joplin",
+                "text": "Joplin",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Maps",
+                "text": "Maps",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Messages",
+                "text": "Messages",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "NekoBox",
+                "text": "NekoBox",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Phone",
+                "text": "Phone",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "PhotoNote",
+                "text": "PhotoNote",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 19,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Photos",
+                "text": "Photos",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Settings",
+                "text": "Settings",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "TMoble",
+                "text": "TMoble",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "YouTube",
+                "text": "YouTube",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "YT Music",
+                "text": "YT Music",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "apps_list_view",
+                "class": "GridView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Gmail",
+                "text": "Gmail",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Photos",
+                "text": "Photos",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "YouTube",
+                "text": "YouTube",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "icon",
+                "class": "TextView",
+                "content_description": "Appium Settings",
+                "text": "Appium Settings",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "prediction_row",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "apps_divider_view",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "all_apps_header",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "g_icon",
+                "class": "ImageView",
+                "content_description": "Google app",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "input",
+                "class": "EditText",
+                "text": "Search apps, web and more",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 34,
+                "resource_id": "typeahead_input",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "mic_icon",
+                "class": "ImageView",
+                "content_description": "Voice search",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "lens_icon",
+                "class": "ImageButton",
+                "content_description": "Google Lens",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 37,
+                "resource_id": "end_icons",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "action_btn_container",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 39,
+                "class": "RelativeLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "search_container_all_apps",
+                "class": "FrameLayout",
+                "content_description": "Search",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "fast_scroller",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "apps_view",
+                "class": "RelativeLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "View",
+                "content_description": "Home",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 44,
+                "resource_id": "overview_actions_view",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "drag_layer",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "launcher",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "tap(18) on {'resource_id': 'icon', 'class': 'TextView', 'content_description': 'PhotoNote', 'text': 'PhotoNote', 'checked': 'false'}"
+    },
+    {
+        "step": 1,
+        "time_consumption": 7.735219,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3148,
+        "completion_tokens": 342,
+        "total_tokens": 3490,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "View",
+                "content_description": "PhotoNote",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "Button",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": " Cozy bookstore corners make rainy afternoons better.",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "View",
+                "content_description": "Your Story\n2 hours ago",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "home\nTab 1 of 5",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "View",
+                "content_description": "search\nTab 2 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "content_description": "post\nTab 3 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "View",
+                "content_description": "activity\nTab 4 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "View",
+                "content_description": "profile\nTab 5 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "swipe(up)"
+    },
+    {
+        "step": 2,
+        "time_consumption": 5.896527,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3154,
+        "completion_tokens": 282,
+        "total_tokens": 3436,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "View",
+                "content_description": "PhotoNote",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "Button",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": " Cozy bookstore corners make rainy afternoons better.",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "View",
+                "content_description": "Your Story\n2 hours ago",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "home\nTab 1 of 5",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "View",
+                "content_description": "search\nTab 2 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "content_description": "post\nTab 3 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "View",
+                "content_description": "activity\nTab 4 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "View",
+                "content_description": "profile\nTab 5 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "swipe(up)"
+    },
+    {
+        "step": 3,
+        "time_consumption": 10.863139,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3158,
+        "completion_tokens": 334,
+        "total_tokens": 3492,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "View",
+                "content_description": "PhotoNote",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "Button",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": " Cozy bookstore corners make rainy afternoons better.",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "View",
+                "content_description": "Your Story\n2 hours ago",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "home\nTab 1 of 5",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "View",
+                "content_description": "search\nTab 2 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "content_description": "post\nTab 3 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "View",
+                "content_description": "activity\nTab 4 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "View",
+                "content_description": "profile\nTab 5 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "swipe(up)"
+    },
+    {
+        "step": 4,
+        "time_consumption": 12.732584,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3163,
+        "completion_tokens": 300,
+        "total_tokens": 3463,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "View",
+                "content_description": "PhotoNote",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "Button",
+                "content_description": "heart.amanda_9212",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": " Cozy bookstore corners make rainy afternoons better.",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "View",
+                "content_description": "Your Story\n2 hours ago",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "home\nTab 1 of 5",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "View",
+                "content_description": "search\nTab 2 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "content_description": "post\nTab 3 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "View",
+                "content_description": "activity\nTab 4 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "View",
+                "content_description": "profile\nTab 5 of 5",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "tap(20) on {'class': 'View', 'content_description': 'post\\nTab 3 of 5', 'checked': 'false'}"
+    },
+    {
+        "step": 5,
+        "time_consumption": 12.597504,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3230,
+        "completion_tokens": 309,
+        "total_tokens": 3539,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "Button",
+                "content_description": "Back",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "View",
+                "content_description": "New Post",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "View",
+                "content_description": "1/4",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "ImageView",
+                "content_description": "Andrew\nand_rew",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "content_description": "2,200 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "content_description": "26 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "EditText",
+                "text": "name",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": "8 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "EditText",
+                "text": "0",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "content_description": "8 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "EditText",
+                "text": "0",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "content_description": "30 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "30 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "text": "Jul 25, 2026 09:04",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "Button",
+                "content_description": "Save",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "ScrollView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 34,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "tap(5) on {'class': 'View', 'checked': 'false'}"
+    },
+    {
+        "step": 6,
+        "time_consumption": 11.174342,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3272,
+        "completion_tokens": 267,
+        "total_tokens": 3539,
+        "package": "com.google.android.providers.media.module",
+        "activity": "com.android.providers.media.photopicker.PhotoPickerGetContentActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "drag_bar",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "privacy_text",
+                "class": "TextView",
+                "text": "This app can only access the photos you select",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "resource_id": "date_header_title",
+                "class": "TextView",
+                "text": "Recent",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "resource_id": "icon_thumbnail",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "CardView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "FrameLayout",
+                "content_description": "Photo taken on Jun 2, 2026, 1:24:43 PM",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "picker_tab_recyclerview",
+                "class": "GridView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "RecyclerView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "picker_tab_viewpager",
+                "class": "ViewPager",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "fragment_container",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "ImageButton",
+                "content_description": "Cancel",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "TextView",
+                "text": "Photos",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "LinearLayout",
+                "content_description": "Photos",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "TextView",
+                "text": "Albums",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "LinearLayout",
+                "content_description": "Albums",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 19,
+                "resource_id": "tab_layout",
+                "class": "HorizontalScrollView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "ImageView",
+                "content_description": "More options",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "LinearLayoutCompat",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "toolbar",
+                "class": "ViewGroup",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "bottom_sheet",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "ViewGroup",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "action_bar_root",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "tap(6) on {'class': 'FrameLayout', 'content_description': 'Photo taken on Jun 2, 2026, 1:24:43\\u202fPM', 'checked': 'false'}"
+    },
+    {
+        "step": 7,
+        "time_consumption": 6.193395,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3615,
+        "completion_tokens": 347,
+        "total_tokens": 3962,
+        "package": "com.chartreux.photo_note",
+        "activity": "com.yalantis.ucrop.UCropActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "ImageButton",
+                "content_description": "Navigate up",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "toolbar_title",
+                "class": "TextView",
+                "text": "Cropper",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "resource_id": "menu_crop",
+                "class": "TextView",
+                "content_description": "Crop",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "LinearLayoutCompat",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "resource_id": "toolbar",
+                "class": "ViewGroup",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "image_view_crop",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "view_overlay",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "ucrop",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "image_view_logo",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "ucrop_frame",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "TextView",
+                "text": "1:1",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "TextView",
+                "text": "3:2",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "TextView",
+                "text": "ORIGINAL",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "FrameLayout",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "TextView",
+                "text": "4:3",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "TextView",
+                "text": "16:9",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "layout_aspect_ratio",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "resource_id": "wrapper_controls",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "controls_shadow",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "image_view_state_aspect_ratio",
+                "class": "ImageView",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 26,
+                "resource_id": "text_view_crop",
+                "class": "TextView",
+                "text": "Crop",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "state_aspect_ratio",
+                "class": "LinearLayout",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "image_view_state_rotate",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "state_rotate",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "image_view_state_scale",
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "state_scale",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wrapper_states",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "class": "RelativeLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 34,
+                "resource_id": "controls_wrapper",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "ucrop_photobox",
+                "class": "RelativeLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 37,
+                "resource_id": "action_bar_root",
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 38,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 39,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 41,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "tap(2) on {'resource_id': 'menu_crop', 'class': 'TextView', 'content_description': 'Crop', 'checked': 'false'}"
+    },
+    {
+        "step": 8,
+        "time_consumption": 5.507039,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3382,
+        "completion_tokens": 327,
+        "total_tokens": 3709,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "Button",
+                "content_description": "Back",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "View",
+                "content_description": "New Post",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "content_description": "1/4",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "ImageView",
+                "content_description": "Andrew\nand_rew",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "content_description": "2,200 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": "26 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "EditText",
+                "text": "name",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "content_description": "8 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "EditText",
+                "text": "0",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "content_description": "8 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "EditText",
+                "text": "0",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "30 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "content_description": "30 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "View",
+                "text": "Jul 25, 2026 09:04",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "Button",
+                "content_description": "Save",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "ScrollView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 32,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 34,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 36,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": " Morning coffee while listening to the rain.",
+        "action": "replace-text(11, Morning coffee while listening to the rain.)"
+    },
+    {
+        "step": 9,
+        "time_consumption": 7.345794,
+        "failed_attempts_before_success": 0,
+        "prompt_tokens": 3411,
+        "completion_tokens": 489,
+        "total_tokens": 3900,
+        "package": "com.chartreux.photo_note",
+        "activity": ".MainActivity",
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "class": "Button",
+                "content_description": "Back",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 1,
+                "class": "View",
+                "content_description": "New Post",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 2,
+                "class": "Button",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 3,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 4,
+                "class": "ImageView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 5,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 6,
+                "class": "View",
+                "content_description": "1/4",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 7,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 8,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 9,
+                "class": "ImageView",
+                "content_description": "Andrew\nand_rew",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 10,
+                "class": "View",
+                "content_description": "2,157 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 11,
+                "class": "EditText",
+                "text": "Morning coffee while listening to the rain.",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 12,
+                "class": "View",
+                "content_description": "26 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 13,
+                "class": "EditText",
+                "text": "name",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "View",
+                "content_description": "8 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 15,
+                "class": "EditText",
+                "text": "0",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 16,
+                "class": "View",
+                "content_description": "8 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 17,
+                "class": "EditText",
+                "text": "0",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 18,
+                "class": "View",
+                "content_description": "30 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 20,
+                "class": "View",
+                "content_description": "30 characters remaining",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 21,
+                "class": "EditText",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 22,
+                "class": "View",
+                "text": "Jul 25, 2026 09:04",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 24,
+                "class": "Button",
+                "content_description": "Save",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 25,
+                "class": "ScrollView",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 27,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 28,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 29,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 30,
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 31,
+                "class": "FrameLayout",
+                "checked": "true"
+            },
+            {
+                "numeric_tag": 32,
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "content",
+                "class": "FrameLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 34,
+                "class": "LinearLayout",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "navigationBarBackground",
+                "class": "View",
+                "checked": "false"
+            },
+            {
+                "numeric_tag": 36,
+                "class": "FrameLayout",
+                "checked": "false"
+            }
+        ],
+        "input": "",
+        "action": "tap(2) on {'class': 'Button', 'checked': 'false'}"
+    }
+]

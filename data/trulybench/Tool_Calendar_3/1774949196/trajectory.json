@@ -1,0 +1,5958 @@
+[
+    {
+        "step": 0,
+        "action": "click(59)",
+        "duration": 0.365,
+        "start_pos": [
+            0.15462962962962962,
+            0.7221760797342193
+        ],
+        "end_pos": [
+            0.15462962962962962,
+            0.7221760797342193
+        ],
+        "package": "com.bbk.launcher2",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:26",
+                "text": "17:26"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "floating_icon_parent",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 46,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 47,
+                "class": "TextView",
+                "content_description": "Origin Notes",
+                "text": "Origin Notes"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "TextView",
+                "content_description": "WPS Office",
+                "text": "WPS Office"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "TextView",
+                "content_description": "天猫精灵",
+                "text": "天猫精灵"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "TextView",
+                "content_description": "DingDing",
+                "text": "DingDing"
+            },
+            {
+                "numeric_tag": 51,
+                "class": "TextView",
+                "content_description": "中国联通",
+                "text": "中国联通"
+            },
+            {
+                "numeric_tag": 52,
+                "class": "TextView",
+                "content_description": "FlClash",
+                "text": "FlClash"
+            },
+            {
+                "numeric_tag": 53,
+                "class": "TextView",
+                "content_description": "Telegram",
+                "text": "Telegram"
+            },
+            {
+                "numeric_tag": 54,
+                "class": "TextView",
+                "content_description": "中国银行",
+                "text": "中国银行"
+            },
+            {
+                "numeric_tag": 55,
+                "class": "TextView",
+                "content_description": "PhotoNote",
+                "text": "PhotoNote"
+            },
+            {
+                "numeric_tag": 56,
+                "class": "TextView",
+                "content_description": "Notes",
+                "text": "Notes"
+            },
+            {
+                "numeric_tag": 57,
+                "class": "TextView",
+                "content_description": "HP Smart",
+                "text": "HP Smart"
+            },
+            {
+                "numeric_tag": 58,
+                "class": "TextView",
+                "content_description": "DroidBot",
+                "text": "DroidBot"
+            },
+            {
+                "numeric_tag": 59,
+                "class": "TextView",
+                "content_description": "Calendar",
+                "text": "Calendar"
+            },
+            {
+                "numeric_tag": 60,
+                "class": "TextView",
+                "content_description": "Duolingo",
+                "text": "Duolingo"
+            },
+            {
+                "numeric_tag": 61,
+                "class": "TextView",
+                "content_description": "Bank App",
+                "text": "Bank App"
+            },
+            {
+                "numeric_tag": 62,
+                "class": "TextView",
+                "content_description": "Joplin",
+                "text": "Joplin"
+            },
+            {
+                "numeric_tag": 63,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 64,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "workspace",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "hiboard_indicator",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 67,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 68,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 69,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 70,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "analog_indicator_container",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "slider_count_indicator",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "slider_anim_indicator",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "workspace_indicator",
+                "class": "FrameLayout",
+                "content_description": "PointerPage 4 of 4"
+            },
+            {
+                "numeric_tag": 75,
+                "class": "TextView",
+                "content_description": "Phone"
+            },
+            {
+                "numeric_tag": 76,
+                "class": "TextView",
+                "content_description": "Messages"
+            },
+            {
+                "numeric_tag": 77,
+                "class": "TextView",
+                "content_description": "Lock"
+            },
+            {
+                "numeric_tag": 78,
+                "class": "TextView",
+                "content_description": "Camera"
+            },
+            {
+                "numeric_tag": 79,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "layout",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "hotseat",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "drag_layer",
+                "class": "FrameLayout",
+                "content_description": "null"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "launcher_container_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 85,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 86,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 87,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 88,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 89,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 90,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_1.jpg",
+        "timestamp": 1774949203.2574651
+    },
+    {
+        "step": 1,
+        "action": "click(130)",
+        "duration": 0.556,
+        "start_pos": [
+            0.7898148148148149,
+            0.7217607973421927
+        ],
+        "end_pos": [
+            0.7898148148148149,
+            0.7217607973421927
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:26",
+                "text": "17:26"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.90"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.90KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "resource_id": "top_toolbar_search_icon",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "top_toolbar_search",
+                "class": "EditText",
+                "text": "Search"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "go_to_today",
+                "class": "Button",
+                "content_description": "Go to today"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "change_view",
+                "class": "Button",
+                "content_description": "Change view"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "ImageView",
+                "content_description": "More options"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "LinearLayoutCompat"
+            },
+            {
+                "numeric_tag": 50,
+                "resource_id": "top_toolbar",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "top_toolbar_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "top_app_bar_layout",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "main_menu",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "top_left_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "top_value",
+                "class": "TextView",
+                "content_description": "March",
+                "text": "March"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "top_right_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "month_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 61,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 62,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 63,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 64,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 67,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 68,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 69,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 70,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 75,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 76,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 77,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 78,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 79,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 85,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 86,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 87,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 88,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 89,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 90,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 99,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 100,
+                "resource_id": "month_view_wrapper",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 101,
+                "resource_id": "month_calendar_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 102,
+                "class": "i"
+            },
+            {
+                "numeric_tag": 103,
+                "resource_id": "top_left_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 104,
+                "resource_id": "top_value",
+                "class": "TextView",
+                "content_description": "April 3 (Fri)",
+                "text": "April 3 (Fri)"
+            },
+            {
+                "numeric_tag": 105,
+                "resource_id": "top_right_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 106,
+                "resource_id": "event_item_color_bar",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 107,
+                "resource_id": "event_item_task_image",
+                "class": "ImageView",
+                "content_description": "Task"
+            },
+            {
+                "numeric_tag": 108,
+                "resource_id": "event_item_title",
+                "class": "TextView",
+                "text": "hello bob"
+            },
+            {
+                "numeric_tag": 109,
+                "resource_id": "event_item_time",
+                "class": "TextView",
+                "text": "All-day"
+            },
+            {
+                "numeric_tag": 110,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 111,
+                "resource_id": "event_item_holder",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 112,
+                "resource_id": "event_item_color_bar",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 113,
+                "resource_id": "event_item_title",
+                "class": "TextView",
+                "text": "test"
+            },
+            {
+                "numeric_tag": 114,
+                "resource_id": "event_item_time",
+                "class": "TextView",
+                "text": "12:00"
+            },
+            {
+                "numeric_tag": 115,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 116,
+                "resource_id": "event_item_holder",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 117,
+                "resource_id": "day_events",
+                "class": "RecyclerView"
+            },
+            {
+                "numeric_tag": 118,
+                "resource_id": "day_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 119,
+                "class": "i"
+            },
+            {
+                "numeric_tag": 120,
+                "resource_id": "fragments_holder",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 121,
+                "resource_id": "swipe_refresh_layout",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 122,
+                "resource_id": "calendar_fab",
+                "class": "ImageButton",
+                "content_description": "New Event"
+            },
+            {
+                "numeric_tag": 123,
+                "resource_id": "main_holder",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 124,
+                "resource_id": "calendar_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 125,
+                "resource_id": "main_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 126,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 127,
+                "resource_id": "action_bar_root",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 128,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 129,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 130,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 131,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 132,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 133,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 134,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 135,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 136,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 137,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 138,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 139,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 140,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 141,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 142,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 143,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_2.jpg",
+        "timestamp": 1774949207.8984015
+    },
+    {
+        "step": 2,
+        "action": "click(66)",
+        "duration": 0.285,
+        "start_pos": [
+            0.812037037037037,
+            0.23338870431893688
+        ],
+        "end_pos": [
+            0.812037037037037,
+            0.23338870431893688
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:26",
+                "text": "17:26"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "resource_id": "top_toolbar_search_icon",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "top_toolbar_search",
+                "class": "EditText",
+                "text": "Search"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "go_to_today",
+                "class": "Button",
+                "content_description": "Go to today"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "change_view",
+                "class": "Button",
+                "content_description": "Change view"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "ImageView",
+                "content_description": "More options"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "LinearLayoutCompat"
+            },
+            {
+                "numeric_tag": 50,
+                "resource_id": "top_toolbar",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "top_toolbar_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "top_app_bar_layout",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "main_menu",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "top_left_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "month_calendar_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 56,
+                "class": "i"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "fragments_holder",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "swipe_refresh_layout",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "main_holder",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "calendar_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 61,
+                "resource_id": "main_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 62,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 63,
+                "resource_id": "action_bar_root",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 64,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 65,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 66,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 67,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 68,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 69,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 70,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 75,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 76,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 77,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 78,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 79,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_3.jpg",
+        "timestamp": 1774949209.9022043
+    },
+    {
+        "step": 3,
+        "action": "click(58)",
+        "duration": 0.143,
+        "start_pos": [
+            0.22407407407407406,
+            0.42940199335548174
+        ],
+        "end_pos": [
+            0.22407407407407406,
+            0.42940199335548174
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:26",
+                "text": "17:26"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "ImageButton",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 45,
+                "class": "TextView",
+                "text": "Edit Task"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "save",
+                "class": "Button",
+                "content_description": "Save"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "delete",
+                "class": "Button",
+                "content_description": "Delete"
+            },
+            {
+                "numeric_tag": 48,
+                "resource_id": "duplicate",
+                "class": "Button",
+                "content_description": "Duplicate task"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "ImageView",
+                "content_description": "More options"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "LinearLayoutCompat"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "task_toolbar",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "task_title",
+                "class": "EditText",
+                "text": "hello bob"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "task_description",
+                "class": "EditText",
+                "text": "Description"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "task_description_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "task_time_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "task_all_day",
+                "class": "CheckBox",
+                "text": "All-day"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "task_all_day_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "task_date",
+                "class": "TextView",
+                "text": "April 3 (Fri)"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "task_date_time_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "task_reminder_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 61,
+                "resource_id": "task_reminder_1",
+                "class": "TextView",
+                "text": "1 hour before"
+            },
+            {
+                "numeric_tag": 62,
+                "resource_id": "task_reminder_2",
+                "class": "TextView",
+                "text": "Add another reminder"
+            },
+            {
+                "numeric_tag": 63,
+                "resource_id": "task_caldav_calendar_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 64,
+                "resource_id": "task_repetition_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "task_repetition",
+                "class": "TextView",
+                "text": "Daily"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "task_repetition_limit_label",
+                "class": "TextView",
+                "text": "Repeat till"
+            },
+            {
+                "numeric_tag": 67,
+                "resource_id": "task_repetition_limit",
+                "class": "TextView",
+                "text": "April 30 2026"
+            },
+            {
+                "numeric_tag": 68,
+                "resource_id": "task_repetition_limit_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 69,
+                "resource_id": "task_repetition_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 70,
+                "resource_id": "task_type_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "task_type",
+                "class": "TextView",
+                "text": "Regular event"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "task_type_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "task_type_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "task_color_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 75,
+                "resource_id": "task_color_text",
+                "class": "TextView",
+                "text": "Task color"
+            },
+            {
+                "numeric_tag": 76,
+                "resource_id": "task_color",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 77,
+                "resource_id": "task_color_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 78,
+                "resource_id": "task_color_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 79,
+                "resource_id": "toggle_mark_complete",
+                "class": "TextView",
+                "text": "Mark completed"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "task_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "task_nested_scrollview",
+                "class": "ScrollView"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "task_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "action_bar_root",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 85,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 86,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 87,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 88,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 89,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 90,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 99,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 100,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_4.jpg",
+        "timestamp": 1774949212.2799537
+    },
+    {
+        "step": 4,
+        "action": "click(71)",
+        "duration": 0.261,
+        "start_pos": [
+            0.5037037037037037,
+            0.6017441860465116
+        ],
+        "end_pos": [
+            0.5037037037037037,
+            0.6017441860465116
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:26",
+                "text": "17:26"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.10"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.10KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_in",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 37,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 45,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "date_picker_header_year",
+                "class": "TextView",
+                "text": "2026"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "date_picker_header_date",
+                "class": "TextView",
+                "text": "Wed, Apr 22"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 49,
+                "resource_id": "date_picker_header",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "View",
+                "content_description": "01 April 2026",
+                "text": "1"
+            },
+            {
+                "numeric_tag": 51,
+                "class": "View",
+                "content_description": "02 April 2026",
+                "text": "2"
+            },
+            {
+                "numeric_tag": 52,
+                "class": "View",
+                "content_description": "03 April 2026",
+                "text": "3"
+            },
+            {
+                "numeric_tag": 53,
+                "class": "View",
+                "content_description": "04 April 2026",
+                "text": "4"
+            },
+            {
+                "numeric_tag": 54,
+                "class": "View",
+                "content_description": "05 April 2026",
+                "text": "5"
+            },
+            {
+                "numeric_tag": 55,
+                "class": "View",
+                "content_description": "06 April 2026",
+                "text": "6"
+            },
+            {
+                "numeric_tag": 56,
+                "class": "View",
+                "content_description": "07 April 2026",
+                "text": "7"
+            },
+            {
+                "numeric_tag": 57,
+                "class": "View",
+                "content_description": "08 April 2026",
+                "text": "8"
+            },
+            {
+                "numeric_tag": 58,
+                "class": "View",
+                "content_description": "09 April 2026",
+                "text": "9"
+            },
+            {
+                "numeric_tag": 59,
+                "class": "View",
+                "content_description": "10 April 2026",
+                "text": "10"
+            },
+            {
+                "numeric_tag": 60,
+                "class": "View",
+                "content_description": "11 April 2026",
+                "text": "11"
+            },
+            {
+                "numeric_tag": 61,
+                "class": "View",
+                "content_description": "12 April 2026",
+                "text": "12"
+            },
+            {
+                "numeric_tag": 62,
+                "class": "View",
+                "content_description": "13 April 2026",
+                "text": "13"
+            },
+            {
+                "numeric_tag": 63,
+                "class": "View",
+                "content_description": "14 April 2026",
+                "text": "14"
+            },
+            {
+                "numeric_tag": 64,
+                "class": "View",
+                "content_description": "15 April 2026",
+                "text": "15"
+            },
+            {
+                "numeric_tag": 65,
+                "class": "View",
+                "content_description": "16 April 2026",
+                "text": "16"
+            },
+            {
+                "numeric_tag": 66,
+                "class": "View",
+                "content_description": "17 April 2026",
+                "text": "17"
+            },
+            {
+                "numeric_tag": 67,
+                "class": "View",
+                "content_description": "18 April 2026",
+                "text": "18"
+            },
+            {
+                "numeric_tag": 68,
+                "class": "View",
+                "content_description": "19 April 2026",
+                "text": "19"
+            },
+            {
+                "numeric_tag": 69,
+                "class": "View",
+                "content_description": "20 April 2026",
+                "text": "20"
+            },
+            {
+                "numeric_tag": 70,
+                "class": "View",
+                "content_description": "21 April 2026",
+                "text": "21"
+            },
+            {
+                "numeric_tag": 71,
+                "class": "View",
+                "content_description": "22 April 2026",
+                "text": "22"
+            },
+            {
+                "numeric_tag": 72,
+                "class": "View",
+                "content_description": "23 April 2026",
+                "text": "23"
+            },
+            {
+                "numeric_tag": 73,
+                "class": "View",
+                "content_description": "24 April 2026",
+                "text": "24"
+            },
+            {
+                "numeric_tag": 74,
+                "class": "View",
+                "content_description": "25 April 2026",
+                "text": "25"
+            },
+            {
+                "numeric_tag": 75,
+                "class": "View",
+                "content_description": "26 April 2026",
+                "text": "26"
+            },
+            {
+                "numeric_tag": 76,
+                "class": "View",
+                "content_description": "27 April 2026",
+                "text": "27"
+            },
+            {
+                "numeric_tag": 77,
+                "class": "View",
+                "content_description": "28 April 2026",
+                "text": "28"
+            },
+            {
+                "numeric_tag": 78,
+                "class": "View",
+                "content_description": "29 April 2026",
+                "text": "29"
+            },
+            {
+                "numeric_tag": 79,
+                "class": "View",
+                "content_description": "30 April 2026",
+                "text": "30"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "month_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "day_picker_view_pager",
+                "class": "ViewPager"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "prev",
+                "class": "ImageButton",
+                "content_description": "Previous month"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "next",
+                "class": "ImageButton",
+                "content_description": "Next month"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "date_picker_day_picker",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 85,
+                "resource_id": "animator",
+                "class": "ViewAnimator"
+            },
+            {
+                "numeric_tag": 86,
+                "class": "ScrollView"
+            },
+            {
+                "numeric_tag": 87,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 88,
+                "resource_id": "datePicker",
+                "class": "DatePicker"
+            },
+            {
+                "numeric_tag": 89,
+                "resource_id": "custom",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 90,
+                "resource_id": "customPanel",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "button2",
+                "class": "Button",
+                "text": "Cancel"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "button1",
+                "class": "Button",
+                "text": "OK"
+            },
+            {
+                "numeric_tag": 93,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "buttonPanel",
+                "class": "ScrollView"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "parentPanel",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 97,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 98,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 99,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 100,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 101,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 102,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 103,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 104,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 105,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 106,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 107,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 108,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 109,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 110,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 111,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_5.jpg",
+        "timestamp": 1774949216.1768913
+    },
+    {
+        "step": 5,
+        "action": "click(47)",
+        "duration": 0.231,
+        "start_pos": [
+            0.8351851851851851,
+            0.7703488372093024
+        ],
+        "end_pos": [
+            0.8351851851851851,
+            0.7703488372093024
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:26",
+                "text": "17:26"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.20"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.20KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_in",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_out",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 46,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 47,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_6.jpg",
+        "timestamp": 1774949218.2586038
+    },
+    {
+        "step": 6,
+        "action": "click(48)",
+        "duration": 0.475,
+        "start_pos": [
+            0.8101851851851852,
+            0.07101328903654484
+        ],
+        "end_pos": [
+            0.8101851851851852,
+            0.07101328903654484
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:27",
+                "text": "17:27"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "ImageButton",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 45,
+                "class": "TextView",
+                "text": "Edit Task"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "save",
+                "class": "Button",
+                "content_description": "Save"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "delete",
+                "class": "Button",
+                "content_description": "Delete"
+            },
+            {
+                "numeric_tag": 48,
+                "resource_id": "duplicate",
+                "class": "Button",
+                "content_description": "Duplicate task"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "ImageView",
+                "content_description": "More options"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "LinearLayoutCompat"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "task_toolbar",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "task_title",
+                "class": "EditText",
+                "text": "hello bob"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "task_description",
+                "class": "EditText",
+                "text": "Description"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "task_description_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "task_time_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "task_all_day",
+                "class": "CheckBox",
+                "text": "All-day"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "task_all_day_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "task_date",
+                "class": "TextView",
+                "text": "April 22 (Wed)"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "task_date_time_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "task_reminder_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 61,
+                "resource_id": "task_reminder_1",
+                "class": "TextView",
+                "text": "1 hour before"
+            },
+            {
+                "numeric_tag": 62,
+                "resource_id": "task_reminder_2",
+                "class": "TextView",
+                "text": "Add another reminder"
+            },
+            {
+                "numeric_tag": 63,
+                "resource_id": "task_caldav_calendar_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 64,
+                "resource_id": "task_repetition_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "task_repetition",
+                "class": "TextView",
+                "text": "Daily"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "task_repetition_limit_label",
+                "class": "TextView",
+                "text": "Repeat till"
+            },
+            {
+                "numeric_tag": 67,
+                "resource_id": "task_repetition_limit",
+                "class": "TextView",
+                "text": "April 30 2026"
+            },
+            {
+                "numeric_tag": 68,
+                "resource_id": "task_repetition_limit_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 69,
+                "resource_id": "task_repetition_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 70,
+                "resource_id": "task_type_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "task_type",
+                "class": "TextView",
+                "text": "Regular event"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "task_type_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "task_type_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "task_color_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 75,
+                "resource_id": "task_color_text",
+                "class": "TextView",
+                "text": "Task color"
+            },
+            {
+                "numeric_tag": 76,
+                "resource_id": "task_color",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 77,
+                "resource_id": "task_color_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 78,
+                "resource_id": "task_color_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 79,
+                "resource_id": "toggle_mark_complete",
+                "class": "TextView",
+                "text": "Mark completed"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "task_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "task_nested_scrollview",
+                "class": "ScrollView"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "task_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "action_bar_root",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 85,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 86,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 87,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 88,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 89,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 90,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 99,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 100,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_7.jpg",
+        "timestamp": 1774949222.719941
+    },
+    {
+        "step": 7,
+        "action": "click(46)",
+        "duration": 0.317,
+        "start_pos": [
+            0.5611111111111111,
+            0.07807308970099668
+        ],
+        "end_pos": [
+            0.5611111111111111,
+            0.07807308970099668
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:27",
+                "text": "17:27"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "ImageButton",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 45,
+                "class": "TextView",
+                "text": "Edit Task"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "save",
+                "class": "Button",
+                "content_description": "Save"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "delete",
+                "class": "Button",
+                "content_description": "Delete"
+            },
+            {
+                "numeric_tag": 48,
+                "resource_id": "duplicate",
+                "class": "Button",
+                "content_description": "Duplicate task"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "ImageView",
+                "content_description": "More options"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "LinearLayoutCompat"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "task_toolbar",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "task_title",
+                "class": "EditText",
+                "text": "hello bob"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "task_description",
+                "class": "EditText",
+                "text": "Description"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "task_description_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "task_time_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "task_all_day",
+                "class": "CheckBox",
+                "text": "All-day"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "task_all_day_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "task_date",
+                "class": "TextView",
+                "text": "April 22 (Wed)"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "task_date_time_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "task_reminder_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 61,
+                "resource_id": "task_reminder_1",
+                "class": "TextView",
+                "text": "1 hour before"
+            },
+            {
+                "numeric_tag": 62,
+                "resource_id": "task_reminder_2",
+                "class": "TextView",
+                "text": "Add another reminder"
+            },
+            {
+                "numeric_tag": 63,
+                "resource_id": "task_caldav_calendar_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 64,
+                "resource_id": "task_repetition_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "task_repetition",
+                "class": "TextView",
+                "text": "Daily"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "task_repetition_limit_label",
+                "class": "TextView",
+                "text": "Repeat till"
+            },
+            {
+                "numeric_tag": 67,
+                "resource_id": "task_repetition_limit",
+                "class": "TextView",
+                "text": "April 30 2026"
+            },
+            {
+                "numeric_tag": 68,
+                "resource_id": "task_repetition_limit_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 69,
+                "resource_id": "task_repetition_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 70,
+                "resource_id": "task_type_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "task_type",
+                "class": "TextView",
+                "text": "Regular event"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "task_type_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "task_type_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "task_color_image",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 75,
+                "resource_id": "task_color_text",
+                "class": "TextView",
+                "text": "Task color"
+            },
+            {
+                "numeric_tag": 76,
+                "resource_id": "task_color",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 77,
+                "resource_id": "task_color_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 78,
+                "resource_id": "task_color_divider",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 79,
+                "resource_id": "toggle_mark_complete",
+                "class": "TextView",
+                "text": "Mark completed"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "task_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "task_nested_scrollview",
+                "class": "ScrollView"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "task_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "action_bar_root",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 85,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 86,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 87,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 88,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 89,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 90,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 99,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 100,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_8.jpg",
+        "timestamp": 1774949225.551076
+    },
+    {
+        "step": 8,
+        "action": "click(45)",
+        "duration": 0.371,
+        "start_pos": [
+            0.21203703703703702,
+            0.6104651162790697
+        ],
+        "end_pos": [
+            0.21203703703703702,
+            0.6104651162790697
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:27",
+                "text": "17:27"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 45,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 46,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 47,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 48,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 49,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 50,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_9.jpg",
+        "timestamp": 1774949231.3493767
+    },
+    {
+        "step": 9,
+        "action": "click(44)",
+        "duration": 0.288,
+        "start_pos": [
+            0.10925925925925926,
+            0.08430232558139535
+        ],
+        "end_pos": [
+            0.10925925925925926,
+            0.08430232558139535
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:27",
+                "text": "17:27"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.10"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.10KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "resource_id": "top_toolbar_search_icon",
+                "class": "ImageView",
+                "content_description": "Search"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "top_toolbar_search",
+                "class": "EditText",
+                "text": "Search"
+            },
+            {
+                "numeric_tag": 46,
+                "resource_id": "change_view",
+                "class": "Button",
+                "content_description": "Change view"
+            },
+            {
+                "numeric_tag": 47,
+                "resource_id": "change_view",
+                "class": "Button",
+                "content_description": "Change view"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "ImageView",
+                "content_description": "More options"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "LinearLayoutCompat"
+            },
+            {
+                "numeric_tag": 50,
+                "resource_id": "top_toolbar",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "top_toolbar_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "top_app_bar_layout",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "main_menu",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "top_left_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "top_value",
+                "class": "TextView",
+                "content_description": "March",
+                "text": "March"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "top_right_arrow",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "month_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 58,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 59,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 60,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 61,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 62,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 63,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 64,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 67,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 68,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 69,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 70,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 75,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 76,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 77,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 78,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 79,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 85,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 86,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 87,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 88,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 89,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 90,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 99,
+                "resource_id": "month_view_background",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 100,
+                "resource_id": "month_view_wrapper",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 101,
+                "resource_id": "month_calendar_holder",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 102,
+                "class": "i"
+            },
+            {
+                "numeric_tag": 103,
+                "resource_id": "fragments_holder",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 104,
+                "resource_id": "swipe_refresh_layout",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 105,
+                "resource_id": "calendar_fab",
+                "class": "ImageButton",
+                "content_description": "New Event"
+            },
+            {
+                "numeric_tag": 106,
+                "resource_id": "main_holder",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 107,
+                "resource_id": "calendar_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 108,
+                "resource_id": "main_coordinator",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 109,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 110,
+                "resource_id": "action_bar_root",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 111,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 112,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 113,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 114,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 115,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 116,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 117,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 118,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 119,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 120,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 121,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 122,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 123,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 124,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 125,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 126,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_10.jpg",
+        "timestamp": 1774949234.86697
+    },
+    {
+        "step": 10,
+        "action": "BACK",
+        "duration": 0.308,
+        "start_pos": [
+            0.7027777777777777,
+            0.9933554817275747
+        ],
+        "end_pos": [
+            0.7027777777777777,
+            0.9933554817275747
+        ],
+        "package": "com.simplemobiletools.calendar.pro",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:27",
+                "text": "17:27"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 45,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 46,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 47,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 48,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 49,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 50,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 51,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 52,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 53,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 54,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 55,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 56,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 57,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_11.jpg",
+        "timestamp": 1774949239.8292046
+    },
+    {
+        "step": 11,
+        "action": "click(82)",
+        "duration": 0.251,
+        "start_pos": [
+            0.009259259259259259,
+            0.0776578073089701
+        ],
+        "end_pos": [
+            0.009259259259259259,
+            0.0776578073089701
+        ],
+        "package": "com.bbk.launcher2",
+        "input": {},
+        "observations": [
+            {
+                "numeric_tag": 0,
+                "resource_id": "status_bar_launch_animation_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 1,
+                "resource_id": "clock",
+                "class": "TextView",
+                "content_description": "17:27",
+                "text": "17:27"
+            },
+            {
+                "numeric_tag": 2,
+                "content_description": "Android System notification: "
+            },
+            {
+                "numeric_tag": 3,
+                "content_description": "Email notification: "
+            },
+            {
+                "numeric_tag": 4,
+                "content_description": "Calendar notification: "
+            },
+            {
+                "numeric_tag": 5,
+                "content_description": "vivoService notification: "
+            },
+            {
+                "numeric_tag": 6,
+                "resource_id": "notificationIcons",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 7,
+                "resource_id": "notification_icon_area_inner",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 8,
+                "resource_id": "notification_icon_area",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 9,
+                "resource_id": "status_bar_start_side_except_capsule",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 10,
+                "resource_id": "status_bar_start_side_except_heads_up",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 11,
+                "resource_id": "status_bar_start_side_content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 12,
+                "resource_id": "status_bar_start_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 13,
+                "resource_id": "cutout_space_view",
+                "class": "View"
+            },
+            {
+                "numeric_tag": 14,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 15,
+                "resource_id": "networkspeed_num",
+                "class": "TextView",
+                "text": "0.00"
+            },
+            {
+                "numeric_tag": 16,
+                "resource_id": "networkspeed_unit",
+                "class": "TextView",
+                "text": "KB/s"
+            },
+            {
+                "numeric_tag": 17,
+                "resource_id": "networkspeed_vertical",
+                "class": "LinearLayout",
+                "content_description": "0.00KB/s"
+            },
+            {
+                "numeric_tag": 18,
+                "resource_id": "speed_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 19,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 20,
+                "content_description": "Ringer vibrate."
+            },
+            {
+                "numeric_tag": 21,
+                "resource_id": "inout_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 22,
+                "resource_id": "mobile_signal"
+            },
+            {
+                "numeric_tag": 23,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 24,
+                "resource_id": "mobile_type",
+                "class": "ImageView",
+                "content_description": "4G+"
+            },
+            {
+                "numeric_tag": 25,
+                "resource_id": "vivo_mobile_hd",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 26,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 27,
+                "resource_id": "mobile_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 28,
+                "resource_id": "mobile_combo",
+                "class": "FrameLayout",
+                "content_description": "Phone signal full."
+            },
+            {
+                "numeric_tag": 29,
+                "resource_id": "wifi_signal",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 30,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 31,
+                "resource_id": "wifi_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 32,
+                "resource_id": "wifi_combo",
+                "class": "FrameLayout",
+                "content_description": "Signal strength: 4 bars of 4 bars"
+            },
+            {
+                "numeric_tag": 33,
+                "resource_id": "statusIcons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 34,
+                "content_description": "Battery 68 percent."
+            },
+            {
+                "numeric_tag": 35,
+                "resource_id": "battery",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 36,
+                "resource_id": "system_icons",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 37,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 38,
+                "resource_id": "status_bar_end_side_content",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 39,
+                "resource_id": "status_bar_end_side_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 40,
+                "resource_id": "status_bar_contents",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 41,
+                "resource_id": "status_bar",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 42,
+                "resource_id": "status_bar_container",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 43,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 44,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 45,
+                "resource_id": "floating_icon_parent",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 46,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 47,
+                "class": "TextView",
+                "content_description": "Origin Notes",
+                "text": "Origin Notes"
+            },
+            {
+                "numeric_tag": 48,
+                "class": "TextView",
+                "content_description": "WPS Office",
+                "text": "WPS Office"
+            },
+            {
+                "numeric_tag": 49,
+                "class": "TextView",
+                "content_description": "天猫精灵",
+                "text": "天猫精灵"
+            },
+            {
+                "numeric_tag": 50,
+                "class": "TextView",
+                "content_description": "DingDing",
+                "text": "DingDing"
+            },
+            {
+                "numeric_tag": 51,
+                "class": "TextView",
+                "content_description": "中国联通",
+                "text": "中国联通"
+            },
+            {
+                "numeric_tag": 52,
+                "class": "TextView",
+                "content_description": "FlClash",
+                "text": "FlClash"
+            },
+            {
+                "numeric_tag": 53,
+                "class": "TextView",
+                "content_description": "Telegram",
+                "text": "Telegram"
+            },
+            {
+                "numeric_tag": 54,
+                "class": "TextView",
+                "content_description": "中国银行",
+                "text": "中国银行"
+            },
+            {
+                "numeric_tag": 55,
+                "class": "TextView",
+                "content_description": "PhotoNote",
+                "text": "PhotoNote"
+            },
+            {
+                "numeric_tag": 56,
+                "class": "TextView",
+                "content_description": "Notes",
+                "text": "Notes"
+            },
+            {
+                "numeric_tag": 57,
+                "class": "TextView",
+                "content_description": "HP Smart",
+                "text": "HP Smart"
+            },
+            {
+                "numeric_tag": 58,
+                "class": "TextView",
+                "content_description": "DroidBot",
+                "text": "DroidBot"
+            },
+            {
+                "numeric_tag": 59,
+                "class": "TextView",
+                "content_description": "Calendar",
+                "text": "Calendar"
+            },
+            {
+                "numeric_tag": 60,
+                "class": "TextView",
+                "content_description": "Duolingo",
+                "text": "Duolingo"
+            },
+            {
+                "numeric_tag": 61,
+                "class": "TextView",
+                "content_description": "Bank App",
+                "text": "Bank App"
+            },
+            {
+                "numeric_tag": 62,
+                "class": "TextView",
+                "content_description": "Joplin",
+                "text": "Joplin"
+            },
+            {
+                "numeric_tag": 63,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 64,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 65,
+                "resource_id": "workspace",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 66,
+                "resource_id": "hiboard_indicator",
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 67,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 68,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 69,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 70,
+                "class": "ImageView"
+            },
+            {
+                "numeric_tag": 71,
+                "resource_id": "analog_indicator_container",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 72,
+                "resource_id": "slider_count_indicator",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 73,
+                "resource_id": "slider_anim_indicator",
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 74,
+                "resource_id": "workspace_indicator",
+                "class": "FrameLayout",
+                "content_description": "PointerPage 4 of 4"
+            },
+            {
+                "numeric_tag": 75,
+                "class": "TextView",
+                "content_description": "Phone"
+            },
+            {
+                "numeric_tag": 76,
+                "class": "TextView",
+                "content_description": "Messages"
+            },
+            {
+                "numeric_tag": 77,
+                "class": "TextView",
+                "content_description": "Lock"
+            },
+            {
+                "numeric_tag": 78,
+                "class": "TextView",
+                "content_description": "Camera"
+            },
+            {
+                "numeric_tag": 79,
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 80,
+                "resource_id": "layout",
+                "class": "ViewGroup"
+            },
+            {
+                "numeric_tag": 81,
+                "resource_id": "hotseat",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 82,
+                "resource_id": "drag_layer",
+                "class": "FrameLayout",
+                "content_description": "null"
+            },
+            {
+                "numeric_tag": 83,
+                "resource_id": "launcher_container_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 84,
+                "resource_id": "content",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 85,
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 86,
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 87,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 88,
+                "class": "RelativeLayout"
+            },
+            {
+                "numeric_tag": 89,
+                "resource_id": "ends_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 90,
+                "resource_id": "recent_apps",
+                "class": "ImageView",
+                "content_description": "Overview"
+            },
+            {
+                "numeric_tag": 91,
+                "resource_id": "home",
+                "class": "ImageView",
+                "content_description": "Home"
+            },
+            {
+                "numeric_tag": 92,
+                "resource_id": "back",
+                "class": "ImageView",
+                "content_description": "Back"
+            },
+            {
+                "numeric_tag": 93,
+                "resource_id": "center_group",
+                "class": "LinearLayout"
+            },
+            {
+                "numeric_tag": 94,
+                "resource_id": "nav_buttons",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 95,
+                "resource_id": "horizontal",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 96,
+                "resource_id": "navigation_inflater",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 97,
+                "resource_id": "navigation_bar_view",
+                "class": "FrameLayout"
+            },
+            {
+                "numeric_tag": 98,
+                "resource_id": "navigation_bar_frame",
+                "class": "FrameLayout"
+            }
+        ],
+        "img": "truly_trajectory\\Tool_Calendar_3\\1774949196\\step_12.jpg",
+        "timestamp": 1774949242.1929767
+    }
+]

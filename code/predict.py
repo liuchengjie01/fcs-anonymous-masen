@@ -273,7 +273,7 @@ def get_weighted_step_scores(outputs, traj_tensor, traj_length, processor):
     log_a = log_p[:, :, :, :processor.action_dim].mean(dim=-1)  
     log_o = log_p[:, :, :, processor.action_dim:processor.action_dim+processor.get_dim()].mean(dim=-1) 
     log_f = log_p[:, :, :, processor.action_dim+processor.get_dim():processor.action_dim+2*processor.get_dim()].mean(dim=-1)
-    weighted_log_p = (log_a * 1.0 + log_o * 1.0 + log_f * 1.0 + log_p_pkg * 5.0) / 4.0
+    weighted_log_p = (log_a * 1.0 + log_o * 1.0 + log_f * 1.0 + log_p_pkg * 1.0) / 4.0
     final_scores = weighted_log_p.mean(dim=0).squeeze(0).cpu().detach().numpy()
     return final_scores[:traj_length]
 

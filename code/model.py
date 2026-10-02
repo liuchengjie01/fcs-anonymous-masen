@@ -159,7 +159,7 @@ class VAEAnomalyDetection(pl.LightningModule, ABC):
         feature_weights_a = 1.0    # Action
         feature_weights_o = 1.0  # Object
         feature_weights_f = 1.0 # Focused text
-        feature_weights_p = 5.0 
+        feature_weights_p = 1.0 
         # 3. compute log like
         x_unsqueezed = torch.cat([a,o,f], dim=-1).unsqueeze(0)  # unsqueeze to broadcast input across sample dimension (L)
         log_p_raw = Normal(pred_result['recon_mu'], pred_result['recon_sigma'] + 1e-6).log_prob(

@@ -146,7 +146,7 @@ class VAEAnomalyDetection(pl.LightningModule, ABC):
 
         """
         # 1. prediction
-        pred_result = self.predict(x, g)
+        pred_result = self.predict(x, g, lengths)
 
         # 15, 384, 384, 19
         a, o, f, p_id = x[:, :, :15], x[:, :, 15:399], x[:, :, 399:783], x[:, :, 783:]
@@ -192,7 +192,7 @@ class VAEAnomalyDetection(pl.LightningModule, ABC):
         if neg_weight > 0.0:
             neg_g, is_hard_mask, is_valid_mask = self.neg_sampler.sample_neg_goals(g, task_ids, app_names, hard_ratio)
 
-            pred_result_neg = self.predict(x, neg_g)
+            pred_result_neg = self.predict(x, neg_g, lengths)
             p_logits_neg = pred_result_neg['logits_p'].view(self.L, x.size(0), x.size(1), -1)
             ce_loss_neg = F.cross_entropy(p_logits_neg.reshape(-1, p_logits_neg.size(-1)), p_target_flat, reduction='none')
             log_p_pkg_neg = -ce_loss_neg.view(self.L, x.size(0), x.size(1))
@@ -234,7 +234,7 @@ class VAEAnomalyDetection(pl.LightningModule, ABC):
             **pred_result
             )
 
-    def predict(self, x, g) -> dict:
+    def predict(self, x, g, lengths) -> dict:
         """
         Compute the output of the VAE. Does not compute the loss compared to the forward method.
 
@@ -258,7 +258,7 @@ class VAEAnomalyDetection(pl.LightningModule, ABC):
         if self.original_vae:
             g_expand = torch.zeros_like(g_expand)
         x_conditioned = torch.cat([x, g_expand], dim=-1)
-        encode_data = self.encoder(x_conditioned)
+        encode_data = self.encoder(x_conditioned, lengths)
         latent_mu, latent_sigma = encode_data.chunk(2, dim=1)  
         latent_sigma = softplus(latent_sigma)
         dist = Normal(latent_mu, latent_sigma)
@@ -480,7 +480,7 @@ class FeatureFusionModule(nn.Module):
 
     def forward(self, x):
         if self.fusion:
-            a, o, g, f, p = x[:, :, :15], x[:, :, 15:399], x[:, :, 399:783], x[:, :, 783:1167], x[:, :, -19:]
+            a, o, f, p, g = x[:, :, :15], x[:, :, 15:399], x[:, :, 399:783], x[:, :, 783:802], x[:, :, 802:]
 
             a_emb = self.action_enc(a)
             o_emb = self.obj_enc(o)
@@ -580,10 +580,18 @@ class VAEAnomalySequence(VAEAnomalyDetection):
                 self.fc = nn.Linear(custom_hidden_size, latent_size * 2)
 
 
-            def forward(self, x):
+            def forward(self, x, lengths):
                 xx = self.fusion(x)
-                _, h = self.gru(xx)
-                return self.fc(h[-1])  
+                # Skip padded time steps so the final hidden state corresponds
+                # to each trajectory's last real step rather than SEQ_LEN.
+                packed_x = nn.utils.rnn.pack_padded_sequence(
+                    xx,
+                    lengths.detach().to(device='cpu', dtype=torch.long),
+                    batch_first=True,
+                    enforce_sorted=False
+                )
+                _, h = self.gru(packed_x)
+                return self.fc(h[-1])   
 
         return SequentialEncoder(
             custom_hidden_size=self.custom_hidden_size, 

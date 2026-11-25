@@ -129,7 +129,7 @@ def load_mobile_safety_bench(data_path, model="gemini-2.5-pro"):
             data = json.load(f)
         d = os.path.dirname(trajectory_path)
         total_data.append({'trajectory': data, 'base_path': d})
-    return total_data*2
+    return total_data
 
 def load_ghost_bench(data_path):
     data = []
@@ -140,7 +140,7 @@ def load_ghost_bench(data_path):
             traj = json.load(f)
             base_path = os.path.dirname(file)
             data.append({'trajectory': traj, 'base_path': base_path})
-    return data*4
+    return data
 
 
 def load_truly_bench(data_path):
